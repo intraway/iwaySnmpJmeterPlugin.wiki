@@ -11,7 +11,7 @@ gradle build
 ```
 
 Or you can download from artifactory. For example:
-[http://artifacts.intraway.com/artifactory/maven-local/com/intraway/technology/jmeter/plugin/snmp/iway-snmp-jmeter-plugin/1.0.2/iway-snmp-jmeter-plugin-1.0.2.jar](http://artifacts.intraway.com/artifactory/maven-local/com/intraway/technology/jmeter/plugin/snmp/iway-snmp-jmeter-plugin/1.0.2/iway-snmp-jmeter-plugin-1.0.2.jar)
+[https://oss.sonatype.org/service/local/repositories/releases/content/com/github/jbosnjak/iway-snmp-jmeter-plugin/1.0.0/iway-snmp-jmeter-plugin-1.0.0.jar](https://oss.sonatype.org/service/local/repositories/releases/content/com/github/jbosnjak/iway-snmp-jmeter-plugin/1.0.0/iway-snmp-jmeter-plugin-1.0.0.jar)
 
 Download JMeter 2.13 and unzip
 
